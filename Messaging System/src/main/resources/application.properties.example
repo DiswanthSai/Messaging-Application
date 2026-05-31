@@ -1,0 +1,14 @@
+
+# Copy to application.properties for local dev, OR set the same keys via environment variables.
+# Never commit real production values.
+
+# spring.datasource.url=jdbc:postgresql://localhost:5432/messages_db
+# spring.datasource.username=your_db_user
+# spring.datasource.password=your_db_password
+
+# Generate a strong JWT secret, e.g. 64 random hex characters (openssl rand -hex 32)
+# jwt.secret=
+
+# Optional overrides
+# jwt.expiration-ms=86400000
+# spring.jpa.show-sql=true
